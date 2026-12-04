@@ -1,0 +1,67 @@
+# Creative learnings (canlı)
+
+Her projeden sonra güncelle. Üç kanıt düzeyi: **[Analytics]** gerçek YouTube verisi ·
+**[Kullanıcı]** Burak'ın onay/ret gerekçesi · **[Gözlem]** public veri veya görsel inceleme.
+Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural adayı"na taşı.
+
+## Kullanıcı tercihleri [Kullanıcı]
+- (2026-12-04, geri bildirim) **Karşılaştırma (compare/vs) videolarında iki taraf da tek görselde
+  görünmeli.** Tek ucu vurgulayan konsept ana aday olamaz.
+- (2026-12-04) **Videonun amacına sadakat:** çarpıcı ama videonun asıl derdi olmayan bir detayı
+  (ör. hesap tutarı) merkeze koyma. Brief'te "bu videonun amacı ne?" netleşmeden üretme.
+- (2026-12-04) **Videoda Burak'la birlikte olan kişi (ör. Tuana ile date) thumbnail'de de olmalı.**
+  Kimlerin videoda olduğu brief'te yoksa üretimden önce sor.
+- (2026-12-04) **Yüz birebir benzemeli.** Fotoğraf gönderilmemişse kendin araştır: YouTube video
+  kareleri (bkz. assets/photos/README.md) ve diğer public görseller.
+- (2026-12-04) **Renk:** aşırı doygun, "teenage" hisli palet istenmiyor; daha olgun, premium ton.
+- (2026-12-04) Baş–vücut oranı doğal olmalı; gereksiz kostüm (durumla ilgisiz takım elbise) istenmiyor.
+- (2026-12-04) **Ibai (@IbaiLlanos) çok beğenilen referans kanal.**
+- (kurulum brief'i, 2026-12-04):
+- Burak her thumbnail'de ana karakterlerden biri.
+- Hedef: mevcut abone değil, Türkiye'de geniş kitle; 1 saniyede anlaşılma.
+- Yapay zekâ görünümü istenmiyor (plastik cilt, bozuk yüz, yapay mimik, anlamsız obje, aşırı HDR).
+- Premium prodüksiyon hissi. Yanıltıcı sahne yok.
+- Geçmiş tasarımlar sorgulanmadan tekrar edilmeyecek.
+- Teslimde önce görseller, rapor ayrı dosyada.
+
+## Onaylananlar
+- **2026-12-04 · TEST 750tl-vs-50000tl · "Tek masa, iki dünya"** [Kullanıcı] En beğenilen. Gerekçe:
+  ucuz ve pahalı date tek görselde doğrudan görünüyor. İtiraz: renk skalası "çok teenage"; daha
+  olgun/premium palet istendi. Yüz benzemiyordu, Tuana yoktu.
+
+- **2026-12-04 · TEST tur 2 · renk skalası** [Kullanıcı] "Kesinlikle yakaladın": nötr gri gün ışığı
+  + koyu amber, sade beyaz rakam, sticker/etiket yok. **Varsayılan palet yönü budur.**
+- **2026-12-04 · TEST tur 2 · "Kadeh tokuşturma" (çift yan yana, dikiş aralarından)** [Kullanıcı]
+  Genel olarak beğenildi; yüzler "biraz benzemiş, daha iyi olabilir".
+
+## Reddedilenler
+- **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
+  Aynı kişiyi bir karede iki kez gösterme.
+- **2026-12-04 · TEST tur 2 · İki panel** [Kullanıcı] Ağız/ifade bozuk çıktı. Geniş dişli gülüşler
+  üretimde bozulmaya yatkın; kapalı ağız veya hafif gülüş daha güvenli.
+- **2026-12-04 · "Hesap şoku" (50.000 TL fiş)** [Kullanıcı] Elendi: videonun amacı hesabın
+  50.000 TL gelmesini vurgulamak değil. Not: "konsept olarak thumbnail iyi" dedi → mekanizma
+  (sonuç şoku + kanıt nesnesi) uygun videoda yeniden denenebilir.
+- **2026-12-04 · "Date POV" (smokinle dönercide)** [Kullanıcı] Elendi: (1) takım elbise beğenilmedi,
+  (2) yalnızca ucuz tarafı gösteriyor; karşılaştırma videosunda iki uç da tek görselde olmalı,
+  (3) baş–vücut oranı bozuk.
+- **2026-12-04 · Üç görselin tamamı — yüz** [Kullanıcı] "Hiçbirinde birebir bana benzemiyor."
+  Thumbnail kırpması referans olarak yetersiz kaldı.
+
+## Kural adayları (≥3 kanıt)
+(henüz yok)
+
+## Hipotezler (test edilecek)
+- [Gözlem] Kişisel bahis içeren "hangisi gerçek" bölümleri seri medyanının 2–4 katı izlenmiş
+  (kız arkadaşım 5,9 Mn, gerçek Burak 4,8 Mn, Tuana'nın kardeşi 3,6 Mn). Thumbnail'de bahsi
+  kişiselleştirmek (Burak'ın kendi riski) denenmeli.
+- [Gözlem] Üç panelli "HANGİSİ GERÇEK X?" şablonu son 8 ayda 0,5–1,7 Mn bandında; tek sahneli
+  hikâye kareleri (saklambaç 2,8 Mn) ayrışıyor olabilir. n küçük, format etkisi ayrıştırılamıyor.
+- [Gözlem] Global ucuz–pahalı örneklerinde yazı yalnızca rakam; soru cümlesi yok.
+- [Gözlem] Test projesinde "sonuç şoku" (fiş) ve "tek kişi iki dünya" kurguları 160 px'te okunaklı.
+  Gerçek performans verisi yok.
+
+## Proje günlüğü
+| Tarih | Proje | Teslim edilen | Kullanıcı kararı | Yayınlanan | Sonuç verisi |
+|---|---|---|---|---|---|
+| 2026-12-04 | TEST 750tl-vs-50000tl-date (kurulum testi) | 3 final | Tur 1: K1 beğenildi (renk + yüz + Tuana revizyonu istendi); K2, K3 elendi. Tur 2 revizyon üretildi | — | — |
