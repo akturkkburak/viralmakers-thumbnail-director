@@ -55,6 +55,11 @@ Yerel renk işlemi (yeniden üretim yok): kontrast +%10, doygunluk ~+%28, soluk 
 Orta seviye renk işlemi: kontrast +%5, doygunluk ~+%13, hafif vibrance. Üçlü karşılaştırma (tur6 / tur8 / tur7):
 `qc/grade_compare_t8.jpg`. Güncel teslim klasörü budur.
 
+## Tur 9 (kullanıcı: tur 8 renkleri "süper"; "hangisi annenin yazmasın, amaç hangisinin iyi olduğunu bulmak") → `final/tur9/`
+"HANGİSİ ANNENİN?" kaldırıldı (videonun sorusu kimin yemeği olduğu değil, hangisinin daha iyi olduğu).
+Yazılar: A yazısız · B "ŞEF"/"ANNE" etiket · C "HANGİSİ DAHA İYİ?" · D "ŞEF Mİ? ANNE Mİ?" · E "KAZANAN KİM?".
+Renk: tur 8 dengesi. Güncel teslim klasörü budur.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

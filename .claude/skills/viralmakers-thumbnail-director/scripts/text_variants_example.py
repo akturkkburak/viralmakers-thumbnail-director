@@ -38,17 +38,19 @@ def text(im,s,xy,size,fill=(255,255,255),anchor='la',shadow=True,box=None,track=
     ImageDraw.Draw(im).text(xy,s,font=f,fill=fill,anchor=anchor)
     return im
 def save(im,p): im.save(p,quality=93,optimize=True,subsampling=0)
-G='generations/'; O='final/tur8/'
+G='generations/'; O='final/tur9/'
 RED=(214,40,34); DARK=(20,20,22); W=(255,255,255)
 # image 1
 b1=grade(brighten(load(G+'D1_solo_r3_nbpro_yt-ref.jpg'),[(390,400,250,270),(960,420,230,290),(1560,440,250,270)]))
 save(b1,O+'1A_solo_yazisiz.jpg')
 im=b1.copy(); text(im,'ŞEF',(70,985),118,W,'ls',box=DARK); text(im,'ANNE',(1850,925),118,W,'rs',box=DARK); save(im,O+'1B_solo_etiket_SEF-ANNE.jpg')
-im=b1.copy(); text(im,'HANGİSİ',(960,905),128,W,'ms'); text(im,'ANNENİN?',(960,1040),128,(255,214,64),'ms'); save(im,O+'1C_solo_HANGISI-ANNENIN.jpg')
+im=b1.copy(); text(im,'HANGİSİ',(960,905),128,W,'ms'); text(im,'DAHA İYİ?',(960,1040),128,(255,214,64),'ms'); save(im,O+'1C_solo_HANGISI-DAHA-IYI.jpg')
 im=b1.copy(); text(im,'ŞEF Mİ?',(960,905),128,W,'ms'); text(im,'ANNE Mİ?',(960,1040),128,W,'ms'); save(im,O+'1D_solo_SEF-MI-ANNE-MI.jpg')
 # image 2
 b2=grade(brighten(load(G+'E1_juri_r6_composite.jpg'),[(790,150,120,130),(1220,150,120,130),(370,520,150,180),(710,560,150,170),(1160,540,150,170),(1630,560,140,170)]))
 save(b2,O+'2A_juri_yazisiz.jpg')
 im=b2.copy(); text(im,'ŞEF',(560,170),120,W,'rs',box=DARK); text(im,'ANNE',(1500,170),120,W,'ls',box=DARK); save(im,O+'2B_juri_etiket_SEF-ANNE.jpg')
-im=b2.copy(); text(im,'HANGİSİ',(60,150),120,DARK,'ls',shadow=False); text(im,'ANNENİN?',(60,275),120,RED,'ls',shadow=False); save(im,O+'2C_juri_HANGISI-ANNENIN.jpg')
+im=b2.copy(); text(im,'HANGİSİ',(60,140),104,DARK,'ls',shadow=False); text(im,'DAHA İYİ?',(60,250),104,RED,'ls',shadow=False); save(im,O+'2C_juri_HANGISI-DAHA-IYI.jpg')
 im=b2.copy(); text(im,'ŞEF Mİ?',(60,150),120,DARK,'ls',shadow=False); text(im,'ANNE Mİ?',(60,275),120,RED,'ls',shadow=False); save(im,O+'2D_juri_SEF-MI-ANNE-MI.jpg')
+im=b1.copy(); text(im,'KAZANAN',(960,905),128,W,'ms'); text(im,'KİM?',(960,1040),128,(255,214,64),'ms'); save(im,O+'1E_solo_KAZANAN-KIM.jpg')
+im=b2.copy(); text(im,'KAZANAN',(60,150),120,DARK,'ls',shadow=False); text(im,'KİM?',(60,275),120,RED,'ls',shadow=False); save(im,O+'2E_juri_KAZANAN-KIM.jpg')

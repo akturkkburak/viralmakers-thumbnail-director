@@ -62,6 +62,10 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
 - **2026-12-05 · sef-vs-anne tur 7** [Kullanıcı] RED: doygunluk ~+%28 / kontrast +%10 "çok fazla canlı". Ham çıktı ise
   "soluk". (Yorumum: hedef orta nokta - doygunluk ~+%10-15, kontrast ~+%5; grade() varsayılanları buna çekildi.)
 
+- **2026-12-05 · sef-vs-anne tur 8** [Kullanıcı] ONAY: orta seviye renk ("bunlar süper": doygunluk ~+%13, kontrast +%5).
+  RED: "HANGİSİ ANNENİN?" yazısı - videonun amacı hangisinin daha iyi olduğunu bulmak. (Yorumum: kapak yazısı
+  videonun gerçek sorusunu sormalı; varsayımla farklı bir soru üretme, emin değilsen önce sor.)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.
