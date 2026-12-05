@@ -45,6 +45,11 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   (2) jüri masada, şef ve anne arkada. İstek: yüzler daha aydınlık + yazılı alternatifler. (Yorumum: yüzlerde
   varsayılan olarak daha parlak, önden dolgu ışığı kullan.)
 
+- **2026-12-05 · sef-vs-anne tur 4** [Kullanıcı] RED: "Havva ve Alper asla benzemiyor." (Yorumum: model ikisini de
+  zayıflatıp "güzelleştirmişti"; gerçek yüz şekli ve yapıları korunmalı. Konuklar için önce kendi kanallarından net,
+  önden kareler topla; kişi başına ayrı geçiş yap; istemde fiziksel tarif yerine "referanstaki ile aynı, güzelleştirme,
+  zayıflatma, abartma" de. Ayrıntılı tarif karikatüre kaçıyor.)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.

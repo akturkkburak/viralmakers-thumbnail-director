@@ -63,3 +63,9 @@ Maliyet: 16 kredi (proje toplamı ≈ 34).
 Referans sayfaları (media_upload): Havva `77396332-fd1c-4da5-995e-47bf77e4881d`, Alper `d35141bc-62d9-42aa-a898-b1601f6d61c8`.
 - Geçiş 1 (ikisi birden, medias = [E1 r2, Alper sayfası, Havva sayfası]): `717f76f5-dc26-418f-9a37-6fa5e0fc3823`, `c2e2c7e0-dad2-4c21-adf5-cf587470adef` (seçilen: Alper iyi, Havva yaşlı).
 - Geçiş 2 (yalnız Havva; "25 years old, youthful smooth skin, soft closed-lip smile, no forehead lines"): `9c1b5838-bf44-4e15-a24f-2de56d6325e8` (seçilen), `3e5a0159-8c5b-402b-a968-8316a4c9fe12`.
+
+## Tur 5 — Havva & Alper, YouTube kareleriyle (nano_banana_pro 2k edit, kişi başına ayrı geçiş)
+Referanslar (media_import_url, i.ytimg.com): Havva `52e0f92a-0b8a-4853-83fc-8228c3119dd9` (XV4lmjYMxp4/1), `0759752e-55f3-4e49-923e-2e945ad7e45b` (D-4vkUOFuQ4/1), `25690ef2-ed82-4311-ab5f-519304eef04c` (gD0520USyjo/3); Alper `46fb7d29-7263-410e-9b43-b3fd7e4611e4` (prPIJ1ps3zk/1), `ca40b440-cb4d-46d2-af1c-776cf925477c` (gD0520USyjo/2).
+- Alper deneme 1 (ayrıntılı fiziksel tarif): `e1bb2796…`, `c64cc52b…` → karikatür (dev saç, yoğun sakal). RED.
+- Alper deneme 2 ("identity-accurate portrait, same … as references, do not stylize/beautify/exaggerate"): `90d499a3-df46-4193-84b3-e43853fb0dcb` (seçilen), `b1c8d9a5…`.
+- Havva (taban = 90d499a3, aynı kalıp + "do not slim her face"): `915a94db-8fa7-4d17-867e-ae82c806c448` (seçilen), `d62ac70f…`.

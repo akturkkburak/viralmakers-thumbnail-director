@@ -35,6 +35,11 @@ Jüri kapağında yalnızca Alper ve Havva'nın yüzleri yeni referanslarla yeni
 diğer dört kişi ve kompozisyon aynı. Aydınlatma ve yazı varyantları (2A–2D) aynı yöntemle yeniden üretildi.
 Referanslar: `assets/photos/guests/havva-alper/ig_*.jpg`.
 
+## Tur 5 (kullanıcı: "Havva ve Alper asla benzemiyor; profillerini incele") → `final/tur5/`
+Instagram bu ortamdan erişilemedi (ağ engeli). @havvahf YouTube kanalındaki 19 video tarandı (kapak + 3 kare), en net
+önden kareler seçildi (`assets/photos/guests/havva-alper/yt_*.jpg`). Kişi başına ayrı geçiş, ayrı referans görselleri.
+Karşılaştırma: `qc/face_compare_alper_t5.jpg`, `qc/face_compare_havva_t5.jpg`. Tur 4 çıktıları geçersiz.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

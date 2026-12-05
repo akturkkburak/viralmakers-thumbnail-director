@@ -47,3 +47,5 @@ Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi 
 - İki gerçek kişili (Burak + konuk) karelerde kimlik karışması.
 
 - 2026-12-05 · nano_banana_pro: kişi başına 3 karelik yatay referans sayfası (tek media) kimlik için yeterli çalıştı. Genç kadın yüzünde ilk geçiş yaşlandırdı; "25 years old, youthful smooth skin, no forehead lines/nasolabial folds" + ifadenin referanstaki doğal gülümsemeye çekilmesi düzeltti.
+
+- 2026-12-05 · nano_banana_pro kimlik: uzun fiziksel tarif (kilo, sakal, saç) özellikleri abartıp karikatür üretti. "Copy his/her real head from the reference photos as an identity-accurate portrait; same X as references; do not stylize, beautify, slim or exaggerate" kalıbı + 3-4 ayrı net referans + kişi başına tek geçiş belirgin daha iyi benzerlik verdi.
