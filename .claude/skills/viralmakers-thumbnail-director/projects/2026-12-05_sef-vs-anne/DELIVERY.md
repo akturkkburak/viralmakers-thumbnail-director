@@ -18,6 +18,18 @@ karakterlerdir**, videodaki gerçek kişilere benzemez · jürinin farklı tabak
 
 Modeller: gpt_image_2_6 (kurgu) → nano_banana_pro (Burak ve jüri yüzleri). Tur 1 finalleri: `final/tur1/`.
 
+## Tur 3 (kullanıcı: "1 ve 2 iyi; yüzleri aydınlat; yazılı alternatifler") → `final/tur3/`
+Yüzler bölgesel olarak aydınlatıldı (yerel işlem, yüzler yeniden üretilmedi → kimlik değişmedi). Yazılar Inter Display
+Black ile sonradan eklendi (Türkçe karakter hatasız).
+| Dosya | Yazı |
+|---|---|
+| 1A_solo_yazisiz / 2A_juri_yazisiz | yok |
+| 1B / 2B `_etiket_SEF-ANNE` | "ŞEF" ve "ANNE" koyu etiket |
+| 1C / 2C `_HANGISI-ANNENIN` | "HANGİSİ ANNENİN?" |
+| 1D / 2D `_SEF-MI-ANNE-MI` | "ŞEF Mİ? ANNE Mİ?" |
+Öneri: "HANGİSİ ANNENİN?" — başlığı tekrar etmiyor, kör tadımı anlatıyor. Varsayım: jüri videoda hangi yemeğin
+anneye ait olduğunu da tahmin ediyor.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|
