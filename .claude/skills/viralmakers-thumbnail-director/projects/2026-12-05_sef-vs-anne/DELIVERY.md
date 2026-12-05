@@ -63,6 +63,12 @@ Renk: tur 8 dengesi. Güncel teslim klasörü budur.
 ## SEÇİLEN (kullanıcı onayı: "şef mi anne mi çok iyi") → `final/SECILEN/`
 `1D_solo_SEF-MI-ANNE-MI.jpg` ve `2D_juri_SEF-MI-ANNE-MI.jpg` (yazısız yedekleri de klasörde).
 
+## Tur 10 (kullanıcı: "Havva ve Tuana benzemiyor; başka referanslarla bir kez daha, başka hiçbir şeye dokunma") → `final/tur10/`
+Yalnız Havva ve Tuana farklı karelerle temiz orijinalden yeniden üretildi, birleştirildi. Piksel farkı kontrolü:
+Alper, Burak, şef, anne bölgeleri tur 9 ile aynı (ortalama fark ≈ 0). Solo kapak değişmedi. İfadeler artık
+referanslardaki doğal gülümseme. Karşılaştırma: `qc/face_compare_tuana_t10.jpg`, `qc/face_compare_havva_t10.jpg`.
+`final/SECILEN/` içindeki jüri dosyaları güncellendi.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

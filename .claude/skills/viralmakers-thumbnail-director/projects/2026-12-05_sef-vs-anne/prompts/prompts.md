@@ -75,3 +75,8 @@ Referanslar: Burak `84dfbab4-27c6-4fb2-89b8-2a5de91aa3fb` (jHd2d5T6tQs/2, gözl�
 Hepsi taban = E1 r2 (`8eb1e0ff…`): Alper `90d499a3…`; Burak+siyah tişört `4da917dd-6e8d-4765-9e12-43282bd7e12b`; Tuana `35a01973-4087-4fa6-9198-d04812bf58d4`; Havva+gözlük `a2abce79-9b7e-4f83-aed6-5ac390ae9a66`.
 Solo (taban D1 `af531d98…`): `3387f8b1-6147-4f3b-a40d-8d19cc1af32e` (seçilen), `5a64e267…` (cam fazla kırmızı, RED).
 Zincirleme denemeler (d86eb0d3 → 87869123 → 50b1cd73) kalite bozulması nedeniyle kullanılmadı.
+
+## Tur 10 — Havva & Tuana, farklı referanslar (taban = E1 r2, tek geçiş, count 3)
+Tuana ref: `1d49df59-fbc2-4132-a1ca-11999a94bd5b` (swcmc1eCipA/3), `87494585-7ebf-45c2-a9d0-661941eb06d1` (xQOcDGN9LkU/3), `dcfa2c46-bdc5-419c-a60a-cef18c423cf9` (A5f00TL23ow/3), `36a64a31-e7e7-4711-8984-17775e87bc32` (Sw_k95d2J4I/1) → seçilen `5ab05919-91d2-456d-b1fe-5fd34b84b96e`.
+Havva ref: `b856d5bc-64d7-477a-89b7-b3072b87f305` (3mFap15zrho/2), `e6890b85-17df-4f82-a890-869f85b653b2` (HoVeK9BN0EM/1), `100b3816-408e-4017-921a-47b4a6dfaab6` (JDJkwu127vo/3), `f87cd1f1-5d63-49ec-832b-3685e5a02f86` (2rEgs_vqK4U/3) + IG sayfası → seçilen `b74205cb-8949-4246-8f93-2fd6dc44b838`.
+Kalıp farkı: "exactly as she looks in those everyday video frames … natural everyday look, no glam retouching, not more tanned than in the photos … her own natural friendly smile from the photos".

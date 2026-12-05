@@ -14,7 +14,7 @@ def raw(a,x0,x1,y0,thr):
     return Image.fromarray(m)
 def soft(mi,grow=31,shrink=15,blur=10):
     return mi.filter(ImageFilter.MaxFilter(grow)).filter(ImageFilter.MinFilter(shrink)).filter(ImageFilter.GaussianBlur(blur))
-A,B,Hh,T=load('A1'),load('B1'),load('H1'),load('T1')
+A,B,Hh,T=load('A1'),load('B1'),load('H3'),load('T3')
 out=o.copy()
 def paste(a,mi):
     global out
@@ -28,6 +28,6 @@ mB=np.asarray(raw(B,0.405,0.79,0.18,10).filter(ImageFilter.MaxFilter(41)).filter
 mB[coreH>0]=0; mB[coreT>0]=0
 paste(B,Image.fromarray(mB).filter(ImageFilter.GaussianBlur(6)))
 res=Image.fromarray(np.clip(out,0,255).astype(np.uint8))
-res.save('generations/E1_juri_r6_composite.jpg',quality=95,subsampling=0)
+res.save('generations/E1_juri_r7_composite.jpg',quality=95,subsampling=0)
 t=res.copy(); t.thumbnail((1600,900)); t.save(f'{S}/comp.jpg',quality=90)
 res.crop((int(W*.38),int(H*.5),int(W*.82),H)).save(f'{S}/compz.jpg',quality=90)

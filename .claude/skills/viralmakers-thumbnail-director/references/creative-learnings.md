@@ -70,6 +70,11 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   "KAZANAN KİM?"). (Yorumum: önceki turlarda başlığı tekrar ettiği için bunu geri plana atmıştım; kullanıcı kısa, iki
   tarafı adlandıran ikilem yazısını tercih ediyor - başlık tekrarı kaygısını bu kanalda fazla büyütme.)
 
+- **2026-12-05 · sef-vs-anne tur 9** [Kullanıcı] RED (ikinci kez): "Havva ve Tuana benzemiyor" - tur 6 yüzleri. (Yorumum:
+  sorun "glam/rötuşlu" görünüm ve yapay ciddi ifadeydi: Tuana fazla bronz ve kontürlü, Havva fazla pürüzsüz. Kişinin
+  videolardaki gündelik hali ve kendi doğal gülümsemesi benzerliği taşıyor; ifadeyi konsepte göre zorlamak yerine
+  referanstaki karakteristik ifadeyi kullan.)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.

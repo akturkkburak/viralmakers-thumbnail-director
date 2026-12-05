@@ -51,3 +51,5 @@ Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi 
 - 2026-12-05 · nano_banana_pro kimlik: uzun fiziksel tarif (kilo, sakal, saç) özellikleri abartıp karikatür üretti. "Copy his/her real head from the reference photos as an identity-accurate portrait; same X as references; do not stylize, beautify, slim or exaggerate" kalıbı + 3-4 ayrı net referans + kişi başına tek geçiş belirgin daha iyi benzerlik verdi.
 
 - 2026-12-05 · nano_banana_pro: aynı görsel üzerinde 4-5 zincirleme edit belirgin bozulma yaratıyor (aşırı keskinlik, pembe hale). Çözüm: her değişikliği temiz orijinalden ayrı tek geçişte üret (paralel), sonra |geçiş − orijinal| fark maskesiyle yerelde birleştir (scripts/composite_people_example.py). Geçişler orijinalle piksel hizalı kalıyor.
+
+- 2026-12-05 · nano_banana_pro kimlik: "everyday video frames / natural everyday look / no glam retouching / skin not more tanned than in the photos / her own natural smile from the photos" ifadeleri, model-görünümü kaymasını belirgin azalttı. Kapalı ağız + kaş kaldırma gibi zorlanmış ifadeler benzerliği düşürüyor. count 3 ile üretip karşılaştırmak işe yarıyor.
