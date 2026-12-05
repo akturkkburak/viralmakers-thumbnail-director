@@ -60,6 +60,9 @@ Orta seviye renk işlemi: kontrast +%5, doygunluk ~+%13, hafif vibrance. Üçlü
 Yazılar: A yazısız · B "ŞEF"/"ANNE" etiket · C "HANGİSİ DAHA İYİ?" · D "ŞEF Mİ? ANNE Mİ?" · E "KAZANAN KİM?".
 Renk: tur 8 dengesi. Güncel teslim klasörü budur.
 
+## SEÇİLEN (kullanıcı onayı: "şef mi anne mi çok iyi") → `final/SECILEN/`
+`1D_solo_SEF-MI-ANNE-MI.jpg` ve `2D_juri_SEF-MI-ANNE-MI.jpg` (yazısız yedekleri de klasörde).
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

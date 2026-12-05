@@ -66,6 +66,10 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   RED: "HANGİSİ ANNENİN?" yazısı - videonun amacı hangisinin daha iyi olduğunu bulmak. (Yorumum: kapak yazısı
   videonun gerçek sorusunu sormalı; varsayımla farklı bir soru üretme, emin değilsen önce sor.)
 
+- **2026-12-05 · sef-vs-anne tur 9** [Kullanıcı] ONAY: "ŞEF Mİ? ANNE Mİ?" yazısı "çok iyi" (diğer seçenekler: "HANGİSİ DAHA İYİ?",
+  "KAZANAN KİM?"). (Yorumum: önceki turlarda başlığı tekrar ettiği için bunu geri plana atmıştım; kullanıcı kısa, iki
+  tarafı adlandıran ikilem yazısını tercih ediyor - başlık tekrarı kaygısını bu kanalda fazla büyütme.)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.
