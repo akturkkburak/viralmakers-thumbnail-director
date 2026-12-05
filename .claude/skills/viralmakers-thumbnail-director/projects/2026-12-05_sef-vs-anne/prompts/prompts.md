@@ -69,3 +69,9 @@ Referanslar (media_import_url, i.ytimg.com): Havva `52e0f92a-0b8a-4853-83fc-8228
 - Alper deneme 1 (ayrıntılı fiziksel tarif): `e1bb2796…`, `c64cc52b…` → karikatür (dev saç, yoğun sakal). RED.
 - Alper deneme 2 ("identity-accurate portrait, same … as references, do not stylize/beautify/exaggerate"): `90d499a3-df46-4193-84b3-e43853fb0dcb` (seçilen), `b1c8d9a5…`.
 - Havva (taban = 90d499a3, aynı kalıp + "do not slim her face"): `915a94db-8fa7-4d17-867e-ae82c806c448` (seçilen), `d62ac70f…`.
+
+## Tur 6 — dört jüri, temiz orijinalden tek geçiş + yerel birleştirme (nano_banana_pro 2k)
+Referanslar: Burak `84dfbab4-27c6-4fb2-89b8-2a5de91aa3fb` (jHd2d5T6tQs/2, gözlük), `8cbb2027-f430-4c2a-a6a0-520960ed0605` (jHd2d5T6tQs/1), `1b30b00c-d7a6-45de-b35d-1f4a512c52d0` (swcmc1eCipA/2); Tuana `9b76f223-1731-4eef-a77b-5a1be29dea67` (_EP2BNT-mQs/3), `448a385b-d01f-4c6b-8a6b-dc8f3c72c131` (xQOcDGN9LkU/1), `5b1ec30f-05fe-4ee2-93ee-54f32ab6ffd4` (ExRhFyz8yIs/3); Havva gözlük `8e6c2603-22af-4097-9ba7-0360fc251141` (3mFap15zrho/1).
+Hepsi taban = E1 r2 (`8eb1e0ff…`): Alper `90d499a3…`; Burak+siyah tişört `4da917dd-6e8d-4765-9e12-43282bd7e12b`; Tuana `35a01973-4087-4fa6-9198-d04812bf58d4`; Havva+gözlük `a2abce79-9b7e-4f83-aed6-5ac390ae9a66`.
+Solo (taban D1 `af531d98…`): `3387f8b1-6147-4f3b-a40d-8d19cc1af32e` (seçilen), `5a64e267…` (cam fazla kırmızı, RED).
+Zincirleme denemeler (d86eb0d3 → 87869123 → 50b1cd73) kalite bozulması nedeniyle kullanılmadı.

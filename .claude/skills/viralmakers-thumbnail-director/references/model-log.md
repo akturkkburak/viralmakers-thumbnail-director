@@ -49,3 +49,5 @@ Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi 
 - 2026-12-05 · nano_banana_pro: kişi başına 3 karelik yatay referans sayfası (tek media) kimlik için yeterli çalıştı. Genç kadın yüzünde ilk geçiş yaşlandırdı; "25 years old, youthful smooth skin, no forehead lines/nasolabial folds" + ifadenin referanstaki doğal gülümsemeye çekilmesi düzeltti.
 
 - 2026-12-05 · nano_banana_pro kimlik: uzun fiziksel tarif (kilo, sakal, saç) özellikleri abartıp karikatür üretti. "Copy his/her real head from the reference photos as an identity-accurate portrait; same X as references; do not stylize, beautify, slim or exaggerate" kalıbı + 3-4 ayrı net referans + kişi başına tek geçiş belirgin daha iyi benzerlik verdi.
+
+- 2026-12-05 · nano_banana_pro: aynı görsel üzerinde 4-5 zincirleme edit belirgin bozulma yaratıyor (aşırı keskinlik, pembe hale). Çözüm: her değişikliği temiz orijinalden ayrı tek geçişte üret (paralel), sonra |geçiş − orijinal| fark maskesiyle yerelde birleştir (scripts/composite_people_example.py). Geçişler orijinalle piksel hizalı kalıyor.

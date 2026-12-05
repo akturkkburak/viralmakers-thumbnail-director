@@ -40,6 +40,13 @@ Instagram bu ortamdan erişilemedi (ağ engeli). @havvahf YouTube kanalındaki 1
 önden kareler seçildi (`assets/photos/guests/havva-alper/yt_*.jpg`). Kişi başına ayrı geçiş, ayrı referans görselleri.
 Karşılaştırma: `qc/face_compare_alper_t5.jpg`, `qc/face_compare_havva_t5.jpg`. Tur 4 çıktıları geçersiz.
 
+## Tur 6 (kullanıcı: Havva'ya kendi gözlüğü; Burak yalnız siyah tişört + gözlüklü; Burak ve Tuana yüzleri yeniden) → `final/tur6/`
+@akturkkburak (12 video) ve @ttuanaireem (4 video) kareleri tarandı. Zincirleme düzenleme görüntüyü bozduğu için
+(aşırı keskinlik, pembe hale) her kişi temiz orijinalden TEK geçişte üretildi ve fark maskeleriyle yerelde birleştirildi
+(`scripts/composite_people_example.py`). Solo kapakta da Burak yeniden işlendi. Karşılaştırma: `qc/face_compare_t6.jpg`
+(üst sıra gerçek kare, alt sıra kapak). Bilinen: Burak'ın sağ kolundaki gerçek dövme kapakta yok; Tuana biraz
+"rötuşlu" görünüyor; solo kapakta gözlük camı renksiz.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

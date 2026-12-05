@@ -85,3 +85,5 @@ yayın zamanı ve seri alışkanlığı aynı anda etkiler. Buradaki her çıkar
 Orkun Işıtmak ucuz–pahalı ve restoran formatlarında tek merkezli yüz + sol/sağ fiyat etiketi dilini
 sahiplenmiş (500 TL vs 10.000 TL). Aynı konuda birebir aynı düzen ayrıştırmaz; Burak'ın farkı
 "ilişki/insan" ekseni: fiyatın yanında bir duygu veya sosyal bahis göster.
+
+- 2026-12-05: Burak kapaklarda düz siyah tişört ve gözlüklü ister (gerçek gözlük: siyah kalın çerçeve, çok hafif pembe cam). Sağ kolunda dövme var. Referans kareler: assets/photos/burak/. Tuana referansları: assets/photos/guests/tuana/. Havva kapakta kendi gözlüğüyle (ince, şeffaf bal rengi, yuvarlak) olmalı.

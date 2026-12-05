@@ -50,6 +50,11 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   önden kareler topla; kişi başına ayrı geçiş yap; istemde fiziksel tarif yerine "referanstaki ile aynı, güzelleştirme,
   zayıflatma, abartma" de. Ayrıntılı tarif karikatüre kaçıyor.)
 
+- **2026-12-05 · sef-vs-anne tur 5** [Kullanıcı] Havva "mutlaka daha önce kullandığı gözlüklerden biriyle"; Burak
+  "üstüm sadece siyah tişört", "beni mutlaka gözlüklü yap"; "Burak ve Tuana yüzleri hiç benzememiş" → kanallarından
+  araştır. (Yorumum: Burak için varsayılan kıyafet düz siyah tişört + siyah kalın çerçeveli gözlük; her kişi için
+  yüzü kendi kanalındaki gerçek karelerden al, YouTube kapakları rötuşlu olduğu için referans olarak kullanma.)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.
