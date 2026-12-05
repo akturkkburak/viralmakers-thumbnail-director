@@ -47,6 +47,10 @@ Karşılaştırma: `qc/face_compare_alper_t5.jpg`, `qc/face_compare_havva_t5.jpg
 (üst sıra gerçek kare, alt sıra kapak). Bilinen: Burak'ın sağ kolundaki gerçek dövme kapakta yok; Tuana biraz
 "rötuşlu" görünüyor; solo kapakta gözlük camı renksiz.
 
+## Tur 7 (kullanıcı: "her şey iyi; soluk görünüyor, biraz daha canlı olsun") → `final/tur7/`
+Yerel renk işlemi (yeniden üretim yok): kontrast +%10, doygunluk ~+%28, soluk renkleri daha çok artıran "vibrance".
+Önce/sonra: `qc/grade_before_after_t7.jpg`. Güncel teslim klasörü budur.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

@@ -16,6 +16,17 @@ def brighten(im,faces,g_face=0.74,g_all=0.93):
     m=m.filter(ImageFilter.GaussianBlur(70)); mm=(np.asarray(m).astype(np.float32)/255)[...,None]
     out=allb*(1-mm)+faceb*mm
     return Image.fromarray((np.clip(out,0,1)*255).astype(np.uint8))
+
+def grade(im,sat=1.28,con=1.10,vib=0.35):
+    # vivid grade: S-curve contrast + saturation; "vibrance" boosts dull colours more than already-saturated ones (protects skin)
+    a=np.asarray(im).astype(np.float32)/255
+    a=np.clip(0.5+(a-0.5)*con,0,1)
+    a=np.where(a<0.5,0.5*(2*a)**1.06,1-0.5*(2*(1-a))**1.06)
+    l=(a*np.array([0.299,0.587,0.114])).sum(-1,keepdims=True)
+    s=a.max(-1,keepdims=True)-a.min(-1,keepdims=True)
+    k=sat+vib*(1-s)-vib*0.5
+    a=np.clip(l+(a-l)*k,0,1)
+    return Image.fromarray((a*255).astype(np.uint8))
 def text(im,s,xy,size,fill=(255,255,255),anchor='la',shadow=True,box=None,track=0):
     f=ImageFont.truetype(F,size)
     if box:
@@ -27,16 +38,16 @@ def text(im,s,xy,size,fill=(255,255,255),anchor='la',shadow=True,box=None,track=
     ImageDraw.Draw(im).text(xy,s,font=f,fill=fill,anchor=anchor)
     return im
 def save(im,p): im.save(p,quality=93,optimize=True,subsampling=0)
-G='generations/'; O='final/tur3/'
+G='generations/'; O='final/tur7/'
 RED=(214,40,34); DARK=(20,20,22); W=(255,255,255)
 # image 1
-b1=brighten(load(G+'D1_uc-yuz-iki-kasik_r2_nbpro.jpg'),[(390,400,250,270),(960,420,230,290),(1560,440,250,270)])
+b1=grade(brighten(load(G+'D1_solo_r3_nbpro_yt-ref.jpg'),[(390,400,250,270),(960,420,230,290),(1560,440,250,270)]))
 save(b1,O+'1A_solo_yazisiz.jpg')
 im=b1.copy(); text(im,'ŞEF',(70,985),118,W,'ls',box=DARK); text(im,'ANNE',(1850,925),118,W,'rs',box=DARK); save(im,O+'1B_solo_etiket_SEF-ANNE.jpg')
 im=b1.copy(); text(im,'HANGİSİ',(960,905),128,W,'ms'); text(im,'ANNENİN?',(960,1040),128,(255,214,64),'ms'); save(im,O+'1C_solo_HANGISI-ANNENIN.jpg')
 im=b1.copy(); text(im,'ŞEF Mİ?',(960,905),128,W,'ms'); text(im,'ANNE Mİ?',(960,1040),128,W,'ms'); save(im,O+'1D_solo_SEF-MI-ANNE-MI.jpg')
 # image 2
-b2=brighten(load(G+'E1_juri-arkada-sef-anne_r2_nbpro.jpg'),[(790,150,120,130),(1220,150,120,130),(370,520,150,180),(710,560,150,170),(1160,540,150,170),(1630,560,140,170)])
+b2=grade(brighten(load(G+'E1_juri_r6_composite.jpg'),[(790,150,120,130),(1220,150,120,130),(370,520,150,180),(710,560,150,170),(1160,540,150,170),(1630,560,140,170)]))
 save(b2,O+'2A_juri_yazisiz.jpg')
 im=b2.copy(); text(im,'ŞEF',(560,170),120,W,'rs',box=DARK); text(im,'ANNE',(1500,170),120,W,'ls',box=DARK); save(im,O+'2B_juri_etiket_SEF-ANNE.jpg')
 im=b2.copy(); text(im,'HANGİSİ',(60,150),120,DARK,'ls',shadow=False); text(im,'ANNENİN?',(60,275),120,RED,'ls',shadow=False); save(im,O+'2C_juri_HANGISI-ANNENIN.jpg')

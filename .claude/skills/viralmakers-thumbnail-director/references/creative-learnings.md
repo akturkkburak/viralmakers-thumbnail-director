@@ -55,6 +55,10 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   araştır. (Yorumum: Burak için varsayılan kıyafet düz siyah tişört + siyah kalın çerçeveli gözlük; her kişi için
   yüzü kendi kanalındaki gerçek karelerden al, YouTube kapakları rötuşlu olduğu için referans olarak kullanma.)
 
+- **2026-12-05 · sef-vs-anne tur 6** [Kullanıcı] "her şey iyi" (yüzler, gözlükler, siyah tişört onaylandı) ama "soluk gibi
+  görünüyor, biraz daha canlı olsun". (Yorumum: model çıktıları varsayılan olarak soluk kalıyor; teslimden önce her
+  kapağa canlı renk işlemi uygula - scripts/text_variants_example.py içindeki grade().)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.
