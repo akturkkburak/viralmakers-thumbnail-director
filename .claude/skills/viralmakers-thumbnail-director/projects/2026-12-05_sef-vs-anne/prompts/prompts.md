@@ -48,3 +48,13 @@ Tuana: yüz referansa yaklaştır, baş dik, kapalı ağız yarım gülüş. Bur
 → `34d92263-70be-446b-8caa-234f10c8899f`
 
 Maliyet: 4×2 + 4×2 + 2 ≈ 18 kredi.
+
+## Tur 4 — şef ve anne yüzleriyle (kullanıcı isteği, 2026-12-05)
+Şef ve anne **kurgusal jenerik karakter** (gerçek kişilere dayanmıyor): şef ~45, kırlaşmış kısa saç, kısa sakal,
+beyaz kep + kruvaze ceket; anne ~55, yuvarlak sıcak yüz, ensede topuz, bordo hırka + çiçekli bluz + kırmızı kareli önlük.
+Kurgu `gpt_image_2_6` high 2k → yüz `nano_banana_pro` 2k (şef/anne "exactly unchanged").
+- **D1 Üç yüz, iki kaşık (solo)**: Burak ortada, solda şef çelik kaşıkla, sağda anne tahta kaşıkla aynı köfteyi uzatıyor; ikisi birbirine rekabetle bakıyor. Yazı yok. `5079aae8-a55d-4b2d-969a-19d1779332fa` → `af531d98-9a6e-4dd6-8b5e-422b762d3700`
+- **D2 Karar anı (solo)**: Burak iki özdeş tabağın başında çiğniyor; arkasında bir yanda anne (tahta kaşık), diğer yanda şef (kollar bağlı). `231c3e03-256d-4827-b294-e101827de9cd` → `f3a1b99f-08e7-413f-8bb5-eded08aa54b5`
+- **E1 Jüri masası + arkada şef ve anne**: ön sıra Alper, Havva, Burak, Tuana ve iki özdeş tabak; arkada ayakta şef ve anne. `700751c3-5fd9-485d-a6d8-7704d785a4d8` → `8eb1e0ff-1c30-413e-a4ad-5c897f2f6729` (dövme silindi, cam renksizleştirildi)
+- **E2 Yüzleşme**: önde solda şef, sağda anne aynı tabağı uzatıyor; ortada dört jüri. `3abd6dfa-ec11-49d2-8e25-a433965029af` → `2c072ee5-a346-441b-8496-89c5170b6fa8`
+Maliyet: 16 kredi (proje toplamı ≈ 34).

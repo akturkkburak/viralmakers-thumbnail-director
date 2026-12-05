@@ -34,6 +34,8 @@ Tek gözlem kural değildir; "n" büyüdükçe güven artar.
 | 2026-12-05 | sef-vs-anne | Solo + iki yandan giren eller, 2 kelime yazı ("ŞEF"/"ANNE") | gpt_image_2_6 high 2k, 2 ref | üretim | Kurgu birebir, eller 5 parmak, "Ş" hatasız. Burak yine ~10 yaş büyük | 2 |
 | 2026-12-05 | aynı | 4 gerçek kişili jüri sahnesi (2 kurgu), 7 referans kare | gpt_image_2_6 high 2k | üretim | 2/2 dizilim ve jestler doğru; kimlikler kabaca tutuyor, Burak'a istenmeyen ön kol dövmesi ekledi | 2 |
 | 2026-12-05 | aynı | 1 ve 4 kişilik yüz düzeltme | nano_banana_pro 2k (edit), [iş + gerçek kareler] | edit | 4/4 kompozisyon ve yazı korundu; Burak/Havva/Alper belirgin yaklaştı, gözlük kalın kaldı ("THICK frame" notu işe yaradı). Tuana en zayıf: yaşlı çıkıyor. Yan etki: ifadeler nötrleşiyor, 3. turda cilt biraz pürüzsüzleşti | 2 |
+| 2026-12-05 | sef-vs-anne tur 4 | Gerçek kişi(ler) + 2 kurgusal karakter (şef, anne) tek karede; 3 ve 6 yüz | gpt_image_2_6 high 2k | üretim | 4/4 kurgu doğru, kurgusal karakterler iki üretim arasında bile tutarlı göründü. 1 karede yine ön kol dövmesi + renkli cam ekledi (promptta "no tattoos, clear lenses" yaz) | 2 |
+| 2026-12-05 | aynı | Yalnız gerçek kişilerin yüzünü düzelt, kurgusal karakterlere dokunma | nano_banana_pro 2k (edit) | edit | 4/4 şef ve anne değişmedi; Burak ve jüri yaklaştı, ifadeler bu kez korundu | 2 |
 
 Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi (11 görsel).
 

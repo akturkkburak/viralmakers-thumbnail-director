@@ -2,41 +2,34 @@
 
 Tarih: 2026-12-05 · Brief: 1 anne ve 1 şef aynı yemekleri yapıyor; jüri (Burak, Tuana İrem, Havva,
 Alper) kimin yaptığını bilmeden tadıp hangisinin daha iyi olduğunu söylüyor. Zorunlu: yalnız Burak'lı
-en az bir versiyon + jürili versiyonlar.
+en az bir versiyon + jürili versiyonlar. **Tur 2 isteği:** şef ve anne de ekranda görünsün; şef
+profesyonel şef, anne tipik Türk annesi.
 
-**Varsayımlar (doğrulanmadı):** yemek türü (köfte + pilav yer tutucu) · şef ve annenin görünümü
-(yüzleri üretilmedi; beyaz ceket / hırka / kareli önlük simge) · jürinin farklı tabakları seçmesi ·
-tadımda göz bağı yok · mekân.
+**Varsayımlar (doğrulanmadı):** yemek türü (köfte + pilav yer tutucu) · şef ve anne **kurgusal jenerik
+karakterlerdir**, videodaki gerçek kişilere benzemez · jürinin farklı tabakları seçmesi · mekân.
 
-## Seçimler
-| # | Dosya | Konsept | Mekanizma | Model(ler) | Puan |
-|---|---|---|---|---|---|
-| Ana (solo) | final/01_MAIN_solo_iki-kasik.jpg | İki kaşık: şefin ve annenin eli aynı köfteyi Burak'a uzatıyor | İkili çatışma / ikilem | gpt_image_2_6 → nano_banana_pro | 83 |
-| A/B 1 (jürili) | final/02_AB_juri-masasi.jpg | Jüri masası: iki özdeş tabak, Tuana ve Havva farklı tabağı gösteriyor | Gizli kimlik + bölünmüş jüri | gpt_image_2_6 → nano_banana_pro ×2 | 82 |
-| A/B 2 (solo) | final/03_AB_solo_iki-tabak.jpg | İki tabak, iki "?": şapka vs önlük | Gizli kimlik | gpt_image_2_6 → nano_banana_pro | 81 |
-| Yedek (jürili) | final/04_ALT_jurinin-gozunden.jpg | Sırtı dönük şef ve anne arasında jüri | Karar anı | gpt_image_2_6 → nano_banana_pro | 73 (zayıf) |
+## Güncel seçimler (tur 2)
+| # | Dosya | Konsept | Mekanizma | Puan |
+|---|---|---|---|---|
+| Ana (solo) | final/01_MAIN_solo_sef-burak-anne.jpg | Burak ortada; şef ve anne iki yandan aynı köfteyi uzatıyor | İkili çatışma / ikilem | 88 |
+| A/B 1 (jürili) | final/02_AB_juri-masasi_sef-anne.jpg | Jüri masada iki özdeş tabakla; arkada şef ve anne | Gizli kimlik + bölünmüş jüri | 83 |
+| A/B 2 (jürili) | final/03_AB_juri_yuzlesme.jpg | Önde şef ve anne aynı tabağı uzatıyor, ortada jüri | Yüzleşme / karar anı | 82 |
+| Yedek (solo) | final/04_ALT_solo_karar-ani.jpg | Burak iki tabağın başında, arkasında anne ve şef | Karar anı | 84 |
 
-## Stratejik açıklama
-- **Ana — İki kaşık.** Tek fikir, 3 odak; 160 px'te en net okunan ve feed testinde doygun rakipler
-  arasında sakinliğiyle ayrışan görsel. İki taraf da karede (kullanıcı kuralı), yüz yok ama roller belli.
-- **A/B 1 — Jüri masası.** Dört jüri de var; "aynı yemek, iki tabak" ve jürinin anlaşamaması tek
-  bakışta. Yazısız olduğu için başlığı tekrar etmiyor.
-- **A/B 2 — İki tabak.** Kör tadımı en doğrudan anlatan solo seçenek; ifade en güçlü burada.
-- **Yedek — Jürinin gözünden.** En sinematik olan; ama yüzler küçük, feed'de koyu kalıyor ve "kimin
-  yaptığını bilmeden" fikriyle çelişebilir. 80 altı: nihai aday olarak önerilmiyor.
+Modeller: gpt_image_2_6 (kurgu) → nano_banana_pro (Burak ve jüri yüzleri). Tur 1 finalleri: `final/tur1/`.
 
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|
-| Curiosity gap (20) | 16 | 17 | 16 | 15 | Cevap hiçbirinde yok; A/B 1'de jüri ayrışması ek soru |
-| Instant clarity (20) | 19 | 17 | 16 | 13 | Ana etiketli ve simetrik; yedekte roller sırttan okunuyor |
-| Mass audience appeal (15) | 14 | 14 | 14 | 13 | Anne yemeği + şef evrensel |
-| Emotional impact (10) | 7 | 8 | 7 | 7 | Ana'da ifade sakin; daha belirgin şüphe iyi olurdu |
-| Hierarchy & mobile (10) | 9 | 7 | 8 | 6 | Jürili karelerde 4 yüz küçülüyor |
-| Face & identity (10) | 8 | 7 | 8 | 7 | Gerçek video kareleriyle karşılaştırıldı; Tuana en zayıf, cilt hafif pürüzsüz |
-| Title synergy (10) | 6 | 9 | 9 | 8 | Ana'daki "ŞEF/ANNE" başlığı tekrar ediyor |
-| Originality (5) | 4 | 3 | 3 | 4 | A/B'ler türün "iki tabak" diline yakın |
-| **Toplam** | **83** | **82** | **81** | **73** | |
+| Curiosity gap (20) | 16 | 17 | 16 | 16 | Cevap yok; A/B 1'de jüri ayrışması ek soru |
+| Instant clarity (20) | 18 | 17 | 16 | 17 | Kep ve önlük 160 px'te okunuyor; yazı gerekmiyor |
+| Mass audience appeal (15) | 15 | 15 | 15 | 15 | Anne + şef yüzleriyle bahis kişiselleşti |
+| Emotional impact (10) | 9 | 8 | 8 | 8 | Ana'da üçlü bakış oyunu en canlı |
+| Hierarchy & mobile (10) | 9 | 7 | 7 | 8 | Jürili karelerde 6 yüz var |
+| Face & identity (10) | 8 | 7 | 7 | 8 | Gerçek karelerle karşılaştırıldı; Tuana ve E2'de Alper en zayıf |
+| Title synergy (10) | 9 | 9 | 9 | 9 | Yazısız; başlığı tekrar etmiyor |
+| Originality (5) | 4 | 3 | 4 | 3 | |
+| **Toplam** | **88** | **83** | **82** | **84** | |
 
 Puanlar tasarım değerlendirmesidir, CTR tahmini değildir.
 
@@ -46,24 +39,23 @@ Puanlar tasarım değerlendirmesidir, CTR tahmini değildir.
 3. HANGİSİ ANNE YEMEĞİ?? (BİLMEDEN TATTIK)
 4. ANNE YEMEĞİ PROFESYONEL ŞEFİ GEÇER Mİ?
 5. ANNE Mİ ŞEF Mİ? (≤40 karakter)
-
-Eşleşme: Ana görsel (üstünde ŞEF/ANNE yazıyor) 3 ve 4 ile; A/B 1 ve A/B 2 (yazısız) 1, 2 veya 5 ile.
-
-## Diğer üretilen tasarımlar (generations/)
-| Dosya | Model | Durum |
-|---|---|---|
-| A1/A2/B1/C1 `_gpt26.jpg` | gpt_image_2_6 | Tur 1: kurgu 4/4 doğru, Burak ~10 yaş büyük → yüz revizyonu |
-| B1_juri-masasi_r2_nbpro.jpg | nano_banana_pro | Tuana başı geride ve yaşlı, Burak ifadesiz → tur 3 |
-
-## Global referanslar
-`references/reference_sheet.jpg` · `references/references.json` (33 video; izlenme, kanal medyanına oran)
+Dört görsel de yazısız; hepsi her başlıkla eşleşir. Jürili görseller için 2 numara en uygun.
 
 ## Bilinen zayıflıklar ve açık noktalar
-- Yemek yer tutucu; gerçek yemek söylenince tabaklar/kaşıklar bölgesel düzenlemeyle değişir.
-- Tuana'nın yüzü (A/B 1) referanstan biraz olgun; Havva gerçek karelerde çoğu zaman gözlüklü, burada gözlüksüz.
-- Şef ve annenin fotoğrafı yok; gelirse GMM tarzı "iki köşede iki yüz" veya yüzlü jüri sahnesi üretilebilir.
-- Göz bağlı tadım (K5) ve sonuç şoku (K6) doğrulanmadığı için üretilmedi.
-- QC: `qc/board_final.jpg`, `qc/feed_mock_*.jpg`, `qc/face_compare_r2.jpg`.
+- Şef ve anne kurgusal; videoyu izleyen kişi thumbnail'deki yüzleri videoda bulamaz. Gerçek fotoğraf/kare
+  gelirse yüzler değiştirilir.
+- "Tipik Türk annesi" başörtüsüz, topuzlu yorumlandı; başörtülü versiyon bölgesel düzenlemeyle yapılabilir.
+- Yemek yer tutucu (köfte + pilav).
+- Tuana'nın yüzü referanstan biraz olgun; Havva gerçek karelerde çoğu zaman gözlüklü, burada gözlüksüz.
+- Solo görsellerde "kör tadım" görünmüyor: şef ve anne kendi yemeklerini açıkça sunuyor (metafor).
+- QC: `qc/board_t2.jpg`, `qc/feed_mock_t2_main.jpg`.
+
+## Tur 1 (şef ve anne yüzsüz) — arşiv
+`final/tur1/`: iki kaşık (83), jüri masası (82), iki tabak (81), jürinin gözünden (73). Kullanıcı: "genel
+olarak beğendim, ama şef ve anne de ekranda olsun."
+
+## Global referanslar
+`references/reference_sheet.jpg` · `references/references.json` (33 video)
 
 ## Geri bildirim (kullanıcı)
-Onaylanan: · Reddedilen: · Gerekçe:
+Tur 1: genel beğeni; şef ve anne yüzleriyle istendi. Tur 2: bekleniyor.
