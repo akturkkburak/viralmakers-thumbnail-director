@@ -31,6 +31,9 @@ Tek gözlem kural değildir; "n" büyüdükçe güven artar.
 | 2026-12-04 | aynı | Çok kişili yüz düzeltme (1 erkek + 2 kadın) | nano_banana_pro 2k (edit), [iş + 3 gerçek kare] | edit | **En iyi sonuç:** kompozisyon/kıyafet/yazı korundu; Burak gençleşti, göz rengi ve yüz hatları gerçek kareye yaklaştı; Tuana iki yüzde de tutarlı | 2 |
 | 2026-12-04 | aynı | aynı prompt | seedream_5_5 2k (edit), tam kare referanslar | edit | **Ret:** referans karedeki ekose gömleği sahneye taşıdı (kıyafet sızıntısı). Tam kare referansla seedream kullanma; yalnızca yüz kırpmasıyla kullan | 1,5 |
 | 2026-12-04 | TEST tur 3 | 2 kişilik yüz düzeltme (çift), 2 ifade varyantı | nano_banana_pro 2k (edit), [iş + 4 gerçek kare] | edit | 2/2 kompozisyon ve yazı korundu, Burak belirgin gençleşti, bardaktaki yazı silindi. Yan etki: kalın gözlük çerçevesi inceldi; promptta çerçeveyi ayrıca sabitle | 2 |
+| 2026-12-05 | sef-vs-anne | Solo + iki yandan giren eller, 2 kelime yazı ("ŞEF"/"ANNE") | gpt_image_2_6 high 2k, 2 ref | üretim | Kurgu birebir, eller 5 parmak, "Ş" hatasız. Burak yine ~10 yaş büyük | 2 |
+| 2026-12-05 | aynı | 4 gerçek kişili jüri sahnesi (2 kurgu), 7 referans kare | gpt_image_2_6 high 2k | üretim | 2/2 dizilim ve jestler doğru; kimlikler kabaca tutuyor, Burak'a istenmeyen ön kol dövmesi ekledi | 2 |
+| 2026-12-05 | aynı | 1 ve 4 kişilik yüz düzeltme | nano_banana_pro 2k (edit), [iş + gerçek kareler] | edit | 4/4 kompozisyon ve yazı korundu; Burak/Havva/Alper belirgin yaklaştı, gözlük kalın kaldı ("THICK frame" notu işe yaradı). Tuana en zayıf: yaşlı çıkıyor. Yan etki: ifadeler nötrleşiyor, 3. turda cilt biraz pürüzsüzleşti | 2 |
 
 Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi (11 görsel).
 

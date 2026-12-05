@@ -14,7 +14,7 @@ yayın zamanı ve seri alışkanlığı aynı anda etkiler. Buradaki her çıkar
 - Sunucu/yapımcı formatı: stüdyoda sosyal tahmin oyunları, dating formatları, konuklu yarışmalar.
 - Uzun videolar 20–50 dk. Son 12 ayda 50 video, medyan ~1,2 Mn izlenme.
 - Tekrarlayan yüzler: Tuana İrem (nişanlı), Murat Kurtaran, Efe Uygaç, Mustafa Emre, Mehmet Kahraman,
-  Yunus Canpolat, Emre Uzunboy, Havva, Eren & Sıla.
+  Yunus Canpolat, Emre Uzunboy, Havva & Alper (Havva'nın kanalı: @havvahf; yüz kareleri `assets/photos/guests/havva-alper/`), Eren & Sıla.
 - Burak'ın güncel görünümü: kısa, dik/dağınık koyu kahve saç; kalın siyah asetat çerçeveli gözlük
   (son ~4 ay). Öncesinde ince altın çerçeveli renkli camlı gözlük dönemi var (~5–24 ay önce).
   Thumbnail'de güncel gözlük kullanılır; kullanıcı aksini söylemedikçe.

@@ -52,6 +52,8 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
 (henüz yok)
 
 ## Hipotezler (test edilecek)
+- [Gözlem, 2026-12-05] Yemek karşılaştırma türünde (33 görsel) tek fikir + ≤2 kelimelik etiket işliyor (Pubity 1,9–2,5×); 3 panel / 4 etiketli düzenler düşük (Pubity 0,36×, kanalın kendi yemek videosu 0,61×).
+- [Gözlem, 2026-12-05] Fotoğrafı olmayan kişi (şef, anne) el/kol, sırt veya simge nesneyle (şapka, önlük) temsil edilebiliyor; 160 px'te roller okunuyor.
 - [Gözlem] Kişisel bahis içeren "hangisi gerçek" bölümleri seri medyanının 2–4 katı izlenmiş
   (kız arkadaşım 5,9 Mn, gerçek Burak 4,8 Mn, Tuana'nın kardeşi 3,6 Mn). Thumbnail'de bahsi
   kişiselleştirmek (Burak'ın kendi riski) denenmeli.
@@ -65,3 +67,4 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
 | Tarih | Proje | Teslim edilen | Kullanıcı kararı | Yayınlanan | Sonuç verisi |
 |---|---|---|---|---|---|
 | 2026-12-04 | TEST 750tl-vs-50000tl-date (kurulum testi) | 3 final | Tur 1: K1 beğenildi (renk + yüz + Tuana revizyonu istendi); K2, K3 elendi. Tur 2 revizyon üretildi | — | — |
+| 2026-12-05 | sef-vs-anne | 3 final + 1 yedek (solo iki kaşık, jüri masası, solo iki tabak) | bekleniyor | — | — |

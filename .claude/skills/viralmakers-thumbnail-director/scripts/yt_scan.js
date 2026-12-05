@@ -17,7 +17,15 @@ async () => {
       const m = (await r.text()).match(/var ytInitialData = (\{.*?\});<\/script>/s);
       if (!m) { out[h] = { err: 'nodata' }; continue; }
       const d = JSON.parse(m[1]);
-      const vs = walk(d, 'videoRenderer', []).map(v => ({ id: v.videoId, title: tx(v.title), views: tx(v.viewCountText), pub: tx(v.publishedTimeText), dur: tx(v.lengthText) }));
+      let vs = walk(d, 'videoRenderer', []).map(v => ({ id: v.videoId, title: tx(v.title), views: tx(v.viewCountText), pub: tx(v.publishedTimeText), dur: tx(v.lengthText) }));
+      // Since 2026-12 channel pages use lockupViewModel (views/age live in metadataParts); search results still use videoRenderer.
+      if (!vs.length) vs = walk(d, 'lockupViewModel', []).map(v => {
+        const md = v.metadata?.lockupMetadataViewModel;
+        const parts = walk(md?.metadata || {}, 'metadataParts', []).flat();
+        const vp = parts.find(p => /view/i.test(p.accessibilityLabel || ''));
+        const pp = parts.find(p => /ago/i.test(p.accessibilityLabel || p.text?.content || ''));
+        return { id: v.contentId, title: md?.title?.content, views: vp?.text?.content || '', pub: pp?.text?.content || '', dur: '' };
+      });
       out[h] = { videos: vs };
     } catch (e) { out[h] = { err: String(e) }; }
     await new Promise(r => setTimeout(r, 800));
