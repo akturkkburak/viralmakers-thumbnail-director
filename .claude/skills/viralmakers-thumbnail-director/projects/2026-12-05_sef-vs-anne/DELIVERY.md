@@ -30,6 +30,11 @@ Black ile sonradan eklendi (Türkçe karakter hatasız).
 Öneri: "HANGİSİ ANNENİN?" — başlığı tekrar etmiyor, kör tadımı anlatıyor. Varsayım: jüri videoda hangi yemeğin
 anneye ait olduğunu da tahmin ediyor.
 
+## Tur 4 (kullanıcı Havva ve Alper için Instagram referansları iletti) → `final/tur4/`
+Jüri kapağında yalnızca Alper ve Havva'nın yüzleri yeni referanslarla yeniden işlendi (nano_banana_pro, 2 geçiş);
+diğer dört kişi ve kompozisyon aynı. Aydınlatma ve yazı varyantları (2A–2D) aynı yöntemle yeniden üretildi.
+Referanslar: `assets/photos/guests/havva-alper/ig_*.jpg`.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

@@ -45,3 +45,5 @@ Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi 
 - `ideogram_4_6` ile Türkçe karakterli kısa yazı.
 - Soul karakter (5–20 gerçek fotoğraf) + `soul_2`/`soul_cinematic` ile kimlik tutarlılığı.
 - İki gerçek kişili (Burak + konuk) karelerde kimlik karışması.
+
+- 2026-12-05 · nano_banana_pro: kişi başına 3 karelik yatay referans sayfası (tek media) kimlik için yeterli çalıştı. Genç kadın yüzünde ilk geçiş yaşlandırdı; "25 years old, youthful smooth skin, no forehead lines/nasolabial folds" + ifadenin referanstaki doğal gülümsemeye çekilmesi düzeltti.

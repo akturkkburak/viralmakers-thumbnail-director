@@ -58,3 +58,8 @@ Kurgu `gpt_image_2_6` high 2k → yüz `nano_banana_pro` 2k (şef/anne "exactly 
 - **E1 Jüri masası + arkada şef ve anne**: ön sıra Alper, Havva, Burak, Tuana ve iki özdeş tabak; arkada ayakta şef ve anne. `700751c3-5fd9-485d-a6d8-7704d785a4d8` → `8eb1e0ff-1c30-413e-a4ad-5c897f2f6729` (dövme silindi, cam renksizleştirildi)
 - **E2 Yüzleşme**: önde solda şef, sağda anne aynı tabağı uzatıyor; ortada dört jüri. `3abd6dfa-ec11-49d2-8e25-a433965029af` → `2c072ee5-a346-441b-8496-89c5170b6fa8`
 Maliyet: 16 kredi (proje toplamı ≈ 34).
+
+## Tur 4 — Havva & Alper yüz yenileme (nano_banana_pro 2k edit)
+Referans sayfaları (media_upload): Havva `77396332-fd1c-4da5-995e-47bf77e4881d`, Alper `d35141bc-62d9-42aa-a898-b1601f6d61c8`.
+- Geçiş 1 (ikisi birden, medias = [E1 r2, Alper sayfası, Havva sayfası]): `717f76f5-dc26-418f-9a37-6fa5e0fc3823`, `c2e2c7e0-dad2-4c21-adf5-cf587470adef` (seçilen: Alper iyi, Havva yaşlı).
+- Geçiş 2 (yalnız Havva; "25 years old, youthful smooth skin, soft closed-lip smile, no forehead lines"): `9c1b5838-bf44-4e15-a24f-2de56d6325e8` (seçilen), `3e5a0159-8c5b-402b-a968-8316a4c9fe12`.
