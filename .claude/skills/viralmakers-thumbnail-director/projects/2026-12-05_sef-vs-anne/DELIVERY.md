@@ -51,6 +51,10 @@ Karşılaştırma: `qc/face_compare_alper_t5.jpg`, `qc/face_compare_havva_t5.jpg
 Yerel renk işlemi (yeniden üretim yok): kontrast +%10, doygunluk ~+%28, soluk renkleri daha çok artıran "vibrance".
 Önce/sonra: `qc/grade_before_after_t7.jpg`. Güncel teslim klasörü budur.
 
+## Tur 8 (kullanıcı: "çok fazla canlı oldu; renk dengesini yakala") → `final/tur8/`
+Orta seviye renk işlemi: kontrast +%5, doygunluk ~+%13, hafif vibrance. Üçlü karşılaştırma (tur6 / tur8 / tur7):
+`qc/grade_compare_t8.jpg`. Güncel teslim klasörü budur.
+
 ## Puan dökümü
 | Ölçüt (max) | Ana | A/B 1 | A/B 2 | Yedek | Gerekçe özeti |
 |---|---|---|---|---|---|

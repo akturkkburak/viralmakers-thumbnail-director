@@ -59,6 +59,9 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   görünüyor, biraz daha canlı olsun". (Yorumum: model çıktıları varsayılan olarak soluk kalıyor; teslimden önce her
   kapağa canlı renk işlemi uygula - scripts/text_variants_example.py içindeki grade().)
 
+- **2026-12-05 · sef-vs-anne tur 7** [Kullanıcı] RED: doygunluk ~+%28 / kontrast +%10 "çok fazla canlı". Ham çıktı ise
+  "soluk". (Yorumum: hedef orta nokta - doygunluk ~+%10-15, kontrast ~+%5; grade() varsayılanları buna çekildi.)
+
 ## Reddedilenler
 - **2026-12-04 · TEST tur 2 · Burak ortada + iki yanda iki Tuana** [Kullanıcı] "Saçma durmuş."
   Aynı kişiyi bir karede iki kez gösterme.

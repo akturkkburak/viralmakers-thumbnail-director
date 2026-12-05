@@ -17,11 +17,11 @@ def brighten(im,faces,g_face=0.74,g_all=0.93):
     out=allb*(1-mm)+faceb*mm
     return Image.fromarray((np.clip(out,0,1)*255).astype(np.uint8))
 
-def grade(im,sat=1.28,con=1.10,vib=0.35):
+def grade(im,sat=1.13,con=1.05,vib=0.16):
     # vivid grade: S-curve contrast + saturation; "vibrance" boosts dull colours more than already-saturated ones (protects skin)
     a=np.asarray(im).astype(np.float32)/255
     a=np.clip(0.5+(a-0.5)*con,0,1)
-    a=np.where(a<0.5,0.5*(2*a)**1.06,1-0.5*(2*(1-a))**1.06)
+    a=np.where(a<0.5,0.5*(2*a)**1.03,1-0.5*(2*(1-a))**1.03)
     l=(a*np.array([0.299,0.587,0.114])).sum(-1,keepdims=True)
     s=a.max(-1,keepdims=True)-a.min(-1,keepdims=True)
     k=sat+vib*(1-s)-vib*0.5
@@ -38,7 +38,7 @@ def text(im,s,xy,size,fill=(255,255,255),anchor='la',shadow=True,box=None,track=
     ImageDraw.Draw(im).text(xy,s,font=f,fill=fill,anchor=anchor)
     return im
 def save(im,p): im.save(p,quality=93,optimize=True,subsampling=0)
-G='generations/'; O='final/tur7/'
+G='generations/'; O='final/tur8/'
 RED=(214,40,34); DARK=(20,20,22); W=(255,255,255)
 # image 1
 b1=grade(brighten(load(G+'D1_solo_r3_nbpro_yt-ref.jpg'),[(390,400,250,270),(960,420,230,290),(1560,440,250,270)]))
