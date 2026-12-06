@@ -119,3 +119,6 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   İtiraz: şef ve anne "çizgi film karakteri gibi". RED: K1 yüzleşme "çocukça"; K3 minik tabak/dev tencere "konsepti anlatmıyor".
   K4 göz bağı "çok güzel ama bizim kanalda işlemedi" (kanal deneyimi, rakamsız). (Yorumum: abartılı kaş çatma/pörtlek göz gibi
   teatral ifadeler çocukça ve çizgi film hissi veriyor; gerilimi yakın kadraj ve bakış yönüyle kur, yan karakterlerde sakin, inandırıcı ifade kullan.)
+
+- **2026-12-06 · sef-vs-anne tur 12** [Kullanıcı] K2 doğal hali için "çok turuncu". (Yorumum: koyu/sıcak mutfak arka planlı karelerde model sıcak döküm
+  veriyor; üretim isteminde "neutral white balance, not orange" yaz ve teslimden önce beyaz dengesini kontrol et.)

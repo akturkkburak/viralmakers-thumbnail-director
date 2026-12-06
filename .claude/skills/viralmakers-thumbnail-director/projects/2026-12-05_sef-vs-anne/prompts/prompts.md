@@ -95,3 +95,12 @@ Yüz geçişi: nano_banana_pro 2k, tek geçiş.
 ## Tur 12 — K2 şef/anne doğallaştırma (2026-12-06)
 Taban `93ad2ce5…`, nano_banana_pro 2k, count 3, yalnız yan karakterler ("real ordinary people, candid documentary photograph, subtle believable expressions, no theatrical grimaces").
 Seçilen `1e8d5679-747e-4329-b076-65baa37ff267`; `a032baa3…` kadrajı kaydırdı, `f92cb479…` şefi başka birine çevirdi. Çıktı: `final/tur12/`.
+
+## Tur 13 — K2 renk düzeltme + 3 yeni konsept (2026-12-06)
+K2 renk: yerel beyaz dengesi (R×0,955, B×1,075) + sıcak tonlarda doygunluk −%14, ardından grade(sat=1.08). Çıktı `final/tur13/K2_baski-ani_renk-duzeltilmis.jpg`.
+Yeni üretimler (gpt_image_2_6 high 2k, ref = K2 doğal `1e8d5679…` + Burak 2 kare; "candid, no caricature, neutral white balance"), yüz geçişi nano_banana_pro "minimal local edit":
+| Konsept | Mekanizma | Üretim | Yüz geçişi |
+|---|---|---|---|
+| K5 Hakem (iki bileği tutuyor, kazanan açıklanmadan) | An öncesi | `66de80ca-71ad-4bd8-b1de-4c54c86c0b69` | `f9674053-92a7-417c-b985-b0ef2e4365da` |
+| K6 İki dünya (bölünmüş mutfak + ikiye bölünmüş tabak) | Tek kişi iki dünya | `8eda6533-51aa-4b67-aca6-212d64a2d566` | `af6080a3-678d-4f88-9722-83e0754b5219` (yüzden geçen beyaz çizgi de silindi) |
+| K7 Karar tabağı (iki aynı tabak, birini öne itiyor) | Kör tadım kararı | `b227838a-a030-4540-8e8f-b3fb9c034b3c` | `0a21f57a-c695-4b01-bfb7-0a8f340afc62` |
