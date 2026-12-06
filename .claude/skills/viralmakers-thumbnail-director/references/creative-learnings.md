@@ -114,3 +114,8 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
   jüri masası kapakları testte düşük tıklama aldı. Rakam/karşılaştırma tabanı verilmedi; Analytics kaydı sayılmaz.
   (Yorumum, hipotez: kullanıcının beğendiği sakin, poz verilmiş, 6 yüzlü stüdyo karesi ile tıklanan kare aynı şey olmayabilir;
   gerilim/olay ve büyük yüz-büyük yemek dene. Tek test, genelleme yapma.) → tur 11: yüzleşme, baskı anı, minik tabak/dev tencere, göz bağı.
+
+- **2026-12-06 · sef-vs-anne tur 11** [Kullanıcı] ONAY: K2 "Baskı anı" (Burak yakın plan, lokma öncesi; şef ve anne omuz üstünden bakıyor) "çok çok beğendim".
+  İtiraz: şef ve anne "çizgi film karakteri gibi". RED: K1 yüzleşme "çocukça"; K3 minik tabak/dev tencere "konsepti anlatmıyor".
+  K4 göz bağı "çok güzel ama bizim kanalda işlemedi" (kanal deneyimi, rakamsız). (Yorumum: abartılı kaş çatma/pörtlek göz gibi
+  teatral ifadeler çocukça ve çizgi film hissi veriyor; gerilimi yakın kadraj ve bakış yönüyle kur, yan karakterlerde sakin, inandırıcı ifade kullan.)

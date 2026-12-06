@@ -91,3 +91,7 @@ Yüz geçişi: nano_banana_pro 2k, tek geçiş.
 | K3 Minik tabak / dev tencere | Kontrast çifti + ölçek | `0bf0d2b2-02c8-476a-85ed-d823e75a7fff` | `8b4a4931-02a3-450b-9484-42ca7ef5ed26` |
 | K4 Göz bağlı tadım | Kör tadım simgesi | `ad0ae514-f4a7-4d18-a41b-6715b38a07e7` | `032a347d-1610-4753-83ad-eab81374007b` (ilk geçiş `0aedd530…`: saç düzleşti) |
 Çıktılar: `final/tur11/`, QC: `qc/tur11_board.jpg`. Renk: grade() onaylı denge; yazı yerelde.
+
+## Tur 12 — K2 şef/anne doğallaştırma (2026-12-06)
+Taban `93ad2ce5…`, nano_banana_pro 2k, count 3, yalnız yan karakterler ("real ordinary people, candid documentary photograph, subtle believable expressions, no theatrical grimaces").
+Seçilen `1e8d5679-747e-4329-b076-65baa37ff267`; `a032baa3…` kadrajı kaydırdı, `f92cb479…` şefi başka birine çevirdi. Çıktı: `final/tur12/`.
