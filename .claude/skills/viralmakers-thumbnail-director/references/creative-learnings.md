@@ -109,3 +109,8 @@ Tek videodan kural çıkarma; aynı örüntü ≥3 kez görülünce "kural aday�
 |---|---|---|---|---|---|
 | 2026-12-04 | TEST 750tl-vs-50000tl-date (kurulum testi) | 3 final | Tur 1: K1 beğenildi (renk + yüz + Tuana revizyonu istendi); K2, K3 elendi. Tur 2 revizyon üretildi | — | — |
 | 2026-12-05 | sef-vs-anne | 3 final + 1 yedek (solo iki kaşık, jüri masası, solo iki tabak) | Tur 1 genel olarak beğenildi; şef ve anne yüzleriyle istendi → tur 2 | — | — |
+
+- **2026-12-06 · sef-vs-anne · test sonucu** [Kullanıcı, rakamsız] "ŞEF Mİ? ANNE Mİ?" solo (Burak ortada, iki yandan kaşık) ve
+  jüri masası kapakları testte düşük tıklama aldı. Rakam/karşılaştırma tabanı verilmedi; Analytics kaydı sayılmaz.
+  (Yorumum, hipotez: kullanıcının beğendiği sakin, poz verilmiş, 6 yüzlü stüdyo karesi ile tıklanan kare aynı şey olmayabilir;
+  gerilim/olay ve büyük yüz-büyük yemek dene. Tek test, genelleme yapma.) → tur 11: yüzleşme, baskı anı, minik tabak/dev tencere, göz bağı.

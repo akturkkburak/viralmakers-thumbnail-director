@@ -80,3 +80,14 @@ Zincirleme denemeler (d86eb0d3 → 87869123 → 50b1cd73) kalite bozulması nede
 Tuana ref: `1d49df59-fbc2-4132-a1ca-11999a94bd5b` (swcmc1eCipA/3), `87494585-7ebf-45c2-a9d0-661941eb06d1` (xQOcDGN9LkU/3), `dcfa2c46-bdc5-419c-a60a-cef18c423cf9` (A5f00TL23ow/3), `36a64a31-e7e7-4711-8984-17775e87bc32` (Sw_k95d2J4I/1) → seçilen `5ab05919-91d2-456d-b1fe-5fd34b84b96e`.
 Havva ref: `b856d5bc-64d7-477a-89b7-b3072b87f305` (3mFap15zrho/2), `e6890b85-17df-4f82-a890-869f85b653b2` (HoVeK9BN0EM/1), `100b3816-408e-4017-921a-47b4a6dfaab6` (JDJkwu127vo/3), `f87cd1f1-5d63-49ec-832b-3685e5a02f86` (2rEgs_vqK4U/3) + IG sayfası → seçilen `b74205cb-8949-4246-8f93-2fd6dc44b838`.
 Kalıp farkı: "exactly as she looks in those everyday video frames … natural everyday look, no glam retouching, not more tanned than in the photos … her own natural friendly smile from the photos".
+
+## Tur 11 — düşük tıklama sonrası yeni konseptler (2026-12-06)
+Üretim: gpt_image_2_6 high 2k, referans = solo taban `3387f8b1…` (şef/anne karakter sürekliliği) + Burak `84dfbab4…`, `18180c45…`.
+Yüz geçişi: nano_banana_pro 2k, tek geçiş.
+| Konsept | Mekanizma | Üretim işi | Yüz geçişi (seçilen) |
+|---|---|---|---|
+| K1 Yüzleşme (şef–anne burun buruna, Burak arada) | İkili çatışma | `cd2cb3e5-cad6-4e2e-b2ad-0c13049702ff` | `606d83eb-d354-4f47-bd1b-30e71acbe6ff` |
+| K2 Baskı anı (lokma öncesi yakın plan) | Duygu yakın planı / an öncesi | `f430dad0-ccc7-495a-bf9b-7028f00281ae` | `93ad2ce5-dd74-46f4-a29d-7344d1650d43` (ilk geçiş `3b4bddaa…` RED: şefi değiştirdi, anne yerine referanstaki genç kadını koydu) |
+| K3 Minik tabak / dev tencere | Kontrast çifti + ölçek | `0bf0d2b2-02c8-476a-85ed-d823e75a7fff` | `8b4a4931-02a3-450b-9484-42ca7ef5ed26` |
+| K4 Göz bağlı tadım | Kör tadım simgesi | `ad0ae514-f4a7-4d18-a41b-6715b38a07e7` | `032a347d-1610-4753-83ad-eab81374007b` (ilk geçiş `0aedd530…`: saç düzleşti) |
+Çıktılar: `final/tur11/`, QC: `qc/tur11_board.jpg`. Renk: grade() onaylı denge; yazı yerelde.

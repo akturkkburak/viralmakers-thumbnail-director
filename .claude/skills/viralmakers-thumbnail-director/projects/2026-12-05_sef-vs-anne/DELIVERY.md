@@ -110,3 +110,10 @@ olarak beğendim, ama şef ve anne de ekranda olsun."
 
 ## Geri bildirim (kullanıcı)
 Tur 1: genel beğeni; şef ve anne yüzleriyle istendi. Tur 2: bekleniyor.
+
+## Tur 11 (2026-12-06) — test sonucu sonrası yeni konseptler
+Kullanıcı bildirimi: "ŞEF Mİ? ANNE Mİ?" solo + jüri kapakları testte düşük tıklama aldı (rakam paylaşılmadı).
+Yorumum (kanıt değil): iki kapak da poz verilmiş, sakin stüdyo kareleriydi; olay/gerilim yoktu, yemek küçüktü, jüri kapağında 6 küçük yüz vardı.
+Yeni konseptler (`final/tur11/`): K1 Yüzleşme · K2 Baskı anı · K3 Minik tabak/dev tencere · K4 Göz bağlı tadım.
+Açık noktalar: K4'te göz bağı videoda doğrulanmadı; K3'te sunum farkı (minik porsiyon/dev tencere) varsayım; yemek (köfte) yer tutucu;
+şef ve anne kurgusal; jüri (Tuana, Havva, Alper) bu turda yok; Burak'ın sağ kol dövmesi yok. Tıklama tahmini yapılmadı.

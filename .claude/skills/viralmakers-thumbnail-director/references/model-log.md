@@ -53,3 +53,6 @@ Toplam test maliyeti (tur 2 dahil ~30 kredi; aşağıdaki ilk tur): ~20,5 kredi 
 - 2026-12-05 · nano_banana_pro: aynı görsel üzerinde 4-5 zincirleme edit belirgin bozulma yaratıyor (aşırı keskinlik, pembe hale). Çözüm: her değişikliği temiz orijinalden ayrı tek geçişte üret (paralel), sonra |geçiş − orijinal| fark maskesiyle yerelde birleştir (scripts/composite_people_example.py). Geçişler orijinalle piksel hizalı kalıyor.
 
 - 2026-12-05 · nano_banana_pro kimlik: "everyday video frames / natural everyday look / no glam retouching / skin not more tanned than in the photos / her own natural smile from the photos" ifadeleri, model-görünümü kaymasını belirgin azalttı. Kapalı ağız + kaş kaldırma gibi zorlanmış ifadeler benzerliği düşürüyor. count 3 ile üretip karşılaştırmak işe yarıyor.
+
+- 2026-12-06 · gpt_image_2_6: önceki onaylı kareyi (job_id) referans vermek kurgusal şef/anne karakterlerini 4 yeni sahnede tutarlı taşıdı; güçlü ifadeler (kaş çatma, yan bakış) bozulmadan çıktı.
+- 2026-12-06 · nano_banana_pro yüz geçişi: 4 referanslı "completely replace the head" isteği yakın planlı 3 kişilik karede sahneyi yeniden kurdu ve referanstaki başka bir kişiyi kareye soktu. "Minimal local edit… change ONLY the face… references are only for his face; do not copy any other person" + yalnızca tek kişilik 2 referans ile düzeldi.
